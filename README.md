@@ -1,0 +1,4 @@
+Hi, I'm Nisha, a passionate and creative nail artist dedicated to making every set of nails a beautiful work of art. I specialize in transforming nails into stunning expressions of style, personality, and creativity.
+From elegant and minimal nail designs to glamorous, trendy, and artistic nail extensions, I love bringing unique ideas to life. My goal is to provide every client with a personalized nail experience that combines beauty, quality, precision, and care.
+I believe that beautiful nails are more than just a fashion statement – they are a reflection of confidence and individuality. That's why I focus on every little detail, ensuring that each design is crafted with creativity and perfection.
+Whether you love simple elegance, modern nail art, or bold and luxurious designs, I'm here to make your nail dreams come true.
